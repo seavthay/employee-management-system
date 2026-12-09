@@ -8,6 +8,8 @@
 **Project Status:** Planning  
 **Version:** 1.0
 
+---
+
 ## 1. Project Background
 
 Small and medium-sized companies often manage employee information and daily HR activities using spreadsheets, paper documents, or multiple disconnected applications.
@@ -47,15 +49,11 @@ The project has the following objectives:
 
 The system is designed for the following user groups:
 
-----------------------------------------------------------------------------------------------------------------
-| User Role          Main Responsibilities                                                                     |
-----------------------------------------------------------------------------------------------------------------
-| Administrator      Manage user accounts, roles, system settings, and overall access.                         |
-----------------------------------------------------------------------------------------------------------------
-| HR Manager         Manage employee records, departments, positions, attendance, leave, and payroll records.  |
-----------------------------------------------------------------------------------------------------------------
-| Employee           View personal information, check attendance records, and submit leave requests.           |
-----------------------------------------------------------------------------------------------------------------
+| User Role | Main Responsibilities |
+|---|---|
+| Administrator | Manage user accounts, roles, system settings, and overall access. |
+| HR Manager | Manage employee records, departments, positions, attendance, leave, and payroll records. |
+| Employee | View personal information, check attendance records, and submit leave requests. |
 
 Each role will have different permissions based on its responsibilities.
 
@@ -65,29 +63,18 @@ Each role will have different permissions based on its responsibilities.
 
 The initial version of the system will focus on essential employee management functions.
 
-------------------------------------------------------------------------------------------------------------
-| Module                           Description                                                             |
-------------------------------------------------------------------------------------------------------------
-| Authentication                   User login, logout, and secure account authentication.                  |
-------------------------------------------------------------------------------------------------------------
-| User & Role Management           Manage user accounts and role-based access.                             |
-------------------------------------------------------------------------------------------------------------
-| Employee Management              Create, view, update, and manage employee records.                      |
-------------------------------------------------------------------------------------------------------------
-| Department Management            Create and manage company departments.                                  |
-------------------------------------------------------------------------------------------------------------
-| Position Management              Manage job positions and employee assignments.                          |
-------------------------------------------------------------------------------------------------------------
-| Attendance Management            Record and review employee attendance.                                  |
-------------------------------------------------------------------------------------------------------------
-| Leave Management                 Submit, review, approve, and reject leave requests.                     |
-------------------------------------------------------------------------------------------------------------
-| Payroll Management               Maintain payroll records and basic salary information.                  |
-------------------------------------------------------------------------------------------------------------
-| Announcements                    Publish and display company announcements.                              |
-------------------------------------------------------------------------------------------------------------
-| Dashboard                        Display relevant summaries and key information based on user roles.     |
-------------------------------------------------------------------------------------------------------------
+| Module | Description |
+|---|---|
+| Authentication | User login, logout, and secure account authentication. |
+| User & Role Management | Manage user accounts and role-based access. |
+| Employee Management | Create, view, update, and manage employee records. |
+| Department Management | Create and manage company departments. |
+| Position Management | Manage job positions and employee assignments. |
+| Attendance Management | Record and review employee attendance. |
+| Leave Management | Submit, review, approve, and reject leave requests. |
+| Payroll Management | Maintain payroll records and basic salary information. |
+| Announcements | Publish and display company announcements. |
+| Dashboard | Display relevant summaries and key information based on user roles. |
 
 ### 5.2 Out of Scope
 
@@ -125,23 +112,15 @@ The system will consist of three main parts:
 
 ## 7. Technology Stack
 
-------------------------------------------------------------------------------------------------------------
-| Layer                 Technology             Purpose                                                     |
-------------------------------------------------------------------------------------------------------------
-| Frontend              React                  Build the user interface.                                   |
-------------------------------------------------------------------------------------------------------------
-| Backend               Node.js + Express      Develop REST APIs and application logic.                    |
-------------------------------------------------------------------------------------------------------------
-| Database              PostgreSQL             Store structured application data.                          |
-------------------------------------------------------------------------------------------------------------
-| API Communication     REST API / JSON        Enable communication between frontend and backend.          |
-------------------------------------------------------------------------------------------------------------
-| Containerization      Docker                 Package and run application services consistently.          |
-------------------------------------------------------------------------------------------------------------
-| Deployment            AWS EC2                Host the application in a cloud environment.                |
-------------------------------------------------------------------------------------------------------------
-| Version Control       Git + GitHub           Track source code changes and collaborate.                  |
-------------------------------------------------------------------------------------------------------------
+| Layer | Technology | Purpose |
+|---|---|---|
+| Frontend | React | Build the user interface. |
+| Backend | Node.js + Express | Develop REST APIs and application logic. |
+| Database | PostgreSQL | Store structured application data. |
+| API Communication | REST API / JSON | Enable communication between frontend and backend. |
+| Containerization | Docker | Package and run application services consistently. |
+| Deployment | AWS EC2 | Host the application in a cloud environment. |
+| Version Control | Git + GitHub | Track source code changes and collaborate. |
 
 The selected technologies are intended to provide a practical foundation for developing, testing, deploying, and maintaining the application.
 
@@ -208,5 +187,7 @@ Potential improvements for future versions include:
 - Advanced HR analytics and reporting.
 
 These enhancements are not commitments for the initial release. They represent possible directions for future development.
+
+---
 
 **End of Project Overview**
